@@ -216,14 +216,6 @@ This plugin is not fully AI-generated. I edited most of the lore and some of the
 
 ---
 
-## 📄 License
-
-Copyright (c) 2026 Skoohy. All rights reserved.
-
-This source code is public for viewing and security checking only. You may not copy, modify, redistribute, or sell it without written permission. See the [LICENSE](LICENSE) file.
-
----
-
 ## 🙋 Support
 
 Found a bug or have a suggestion? Join my Discord server: **https://discord.gg/hGZvUmHs2t**, or open an [issue](../../issues). Feedback is always welcome.
